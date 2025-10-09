@@ -1,12 +1,14 @@
-# Testing phase
+# Testing phase, run inference on webcam video stream and display results with bounding boxes + labels
 from ultralytics import YOLO
 import cv2
 
 # Load your trained YOLOv8 model
 model = YOLO("runs/detect/train/weights/best.pt")  # your trained weights
 
+print("Starting webcam...")
 # Open default webcam
 cap = cv2.VideoCapture(0)
+print("Webcam started.")
 
 while True:
     ret, frame = cap.read()
