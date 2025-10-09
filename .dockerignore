@@ -1,0 +1,5 @@
+# .dockerignore
+
+datasets/
+.git
+__pycache__/
